@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}grafQ - Ebooks at Reasonable Prices{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<main class="flex items-center justify-center min-h-[calc(100vh-80px)]">
+    <div class="text-center px-4">
+        <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-6">
+            Have your favourite <span class="text-accent-500">ebooks</span> at most reasonable prices.
+        </h1>
+        <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+            Discover a curated collection of digital books at prices you'll love.
+        </p>
+        <a href="{% url 'products:product_list' %}"
+            class="inline-flex items-center text-white bg-accent-500 hover:bg-accent-600 focus:ring-4 focus:ring-orange-300 font-medium rounded-lg text-lg px-8 py-4 transition-all duration-300 hover:scale-105">
+            Browse Ebooks
+            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3">
+                </path>
+            </svg>
+        </a>
+    </div>
+</main>
+{% endblock %}
